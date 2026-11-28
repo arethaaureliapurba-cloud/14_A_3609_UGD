@@ -1,4 +1,3 @@
-
 class DeliveryOrder {
     constructor(id) {
         this.id = id;

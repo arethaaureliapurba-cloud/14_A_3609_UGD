@@ -9,6 +9,7 @@ class Coffee {
         return `Coffee ${this.name} (${this.size}) - Rp${this.price}`;
     }
 }
+
 class Tea {
     constructor(name, size) {
         this.name = name;
@@ -16,6 +17,9 @@ class Tea {
         this.price = size === "small" ? 12000 : 18000;
     }
 
+    describe() {
+        return `Tea ${this.name} (${this.size}) - Rp${this.price}`;
+    }
 }
 
 class DrinkFactory {
